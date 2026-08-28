@@ -1,5 +1,5 @@
 # samba_tools
-安装smaba小工具
+安装smaba小工具 仅限Debian / Ubuntu 系列系统
 # Samba Manager
 
 Samba 交互式管理工具集，一键安装、配置共享、用户管理、服务控制、测试访问。
