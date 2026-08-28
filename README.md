@@ -29,3 +29,4 @@ Samba 交互式管理工具集，一键安装、配置共享、用户管理、�
 - GUI 版需桌面环境 + python3-tk（自动安装）
 
 ## License
+MIT
